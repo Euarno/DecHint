@@ -1,0 +1,9 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "plugin": {
+    "name": "DecHint",
+    "entryPoint": "dechint_entry.py",
+    "version": "1.1.0",
+    "description": "Hex-Rays pseudocode expression simplification hints — non-invasive annotation plugin"
+  }
+}
